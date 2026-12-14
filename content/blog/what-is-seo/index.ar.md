@@ -37,6 +37,8 @@ featured_image_alt: "ما هو ال SEO"
 - **الرابط الخلفي (Backlink)**: رابط من موقع ثاني يشير لموقعك.
 - **نسبة التحويل (CTR)**: نسبة الناس اللي نقروا على نتيجتك من بين كل اللي شافوها.
 
+**تعرف علي**: [ما هو الباك لينك (Backlink)](https://zero2one.sa/blog/ar/what-is-backlink/)
+
 ### كيف تتعلم السيو من الصفر؟
 
 ابدأ بدليل جوجل المجاني (Google SEO Starter Guide)، وتابع مدونة Google Search Central لآخر التحديثات. 
