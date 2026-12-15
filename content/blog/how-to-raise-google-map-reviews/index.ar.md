@@ -9,7 +9,7 @@ draft: false
 archived: false
 categories:
   - "seo"
-featured_image: "social_media_ads_editable-pptx.webp"
+featured_image: "expo-arabic-pptx.webp"
 featured_image_alt: "كيف ترفع تقييمات قوقل ماب"
 ---
 
