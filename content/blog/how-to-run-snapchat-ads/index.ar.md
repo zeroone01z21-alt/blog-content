@@ -9,7 +9,7 @@ draft: false
 archived: false
 categories:
   - "advertising"
-featured_image: "snapchat-marketing-essentials.webp"
+featured_image: "expo-arabic-pptx-2-2.webp"
 featured_image_alt: "كيف اسوي اعلانات في السناب"
 ---
 
