@@ -9,7 +9,7 @@ draft: false
 archived: false
 categories:
   - "ecommerce"
-featured_image: "445a6c476446.webp"
+featured_image: "expo-arabic-pptx-2.webp"
 featured_image_alt: "الفرق بين التجارة الإلكترونية والتسويق الإلكتروني"
 ---
 
